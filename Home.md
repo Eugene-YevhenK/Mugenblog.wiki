@@ -1,1 +1,1 @@
-# To set up project just rub `bin/setup`
+# To set up project just run `bin/setup`
