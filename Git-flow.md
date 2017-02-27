@@ -1,0 +1,4 @@
+- use only rebase flow!
+- assign the task to yourself and mark it with `in progress` label
+- create new feature/fix branch from master
+- create pull request and assign it to [EvgeniiK](https://github.com/EvgeniiK)
