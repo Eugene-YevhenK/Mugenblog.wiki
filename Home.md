@@ -1,1 +1,1 @@
-Welcome to the Mugenblog wiki!
+# To set up project just rub `bin/setup`
